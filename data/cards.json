@@ -5199,6 +5199,423 @@
     }
    ],
    "tier": 2
+  },
+  {
+   "id": "africa-slave-trades",
+   "topic": "history",
+   "topics": [
+    "history"
+   ],
+   "title": "The long shadow of the slave trades: how four centuries of raids still shape Africa's economies",
+   "summary": "Why are some parts of Africa much poorer today than others, even when they sit on the same continent and share similar climates? For decades, economists pointed mainly to colonial borders, geography, or post-independence policies. Then the economist Nathan Nunn asked a deeper question: what if the damage started centuries earlier, during the slave trades?\n\nBetween 1400 and 1900, Africa suffered four overlapping slave trades — across the Atlantic, the Indian Ocean, the Red Sea, and the Sahara. Rather than relying on vague guesses, Nunn combined historical shipping records with documents recording the ethnic origins of enslaved people to estimate how many individuals were taken from each modern country.\n\nThe pattern was stark. The countries that lost the most people to the slave trades centuries ago are systematically poorer today, even though historical evidence suggests they were often the more developed and densely populated regions before the raids began.\n\nFollow-up work with Leonard Wantchekon uncovered one lasting mechanism: mistrust. Because people were often kidnapped or betrayed by neighbours, acquaintances, or local leaders to supply the trade, communities that endured heavier raiding developed deep norms of suspicion — norms that still show up in surveys five hundred years later.",
+   "deepDive": "Nathan Nunn (2008) built country-level export estimates across 52 African nations covering four slave trades between 1400 and 1900, combining the Trans-Atlantic Slave Trade Database with 54 historical samples recording the ethnic identities of over 80,000 enslaved people. Across the four trades, roughly 18 million people were exported (about 12 million across the Atlantic and roughly 6 million across the Indian Ocean, Red Sea, and trans-Saharan routes). Nunn found a strong, negative relationship between slave exports normalised by land area and real GDP per capita in 2000. Using sailing and overland distances from each country to the main slave markets as instrumental variables, he argued that the relationship was causal rather than a reflection of pre-existing poverty — indeed, pre-colonial population density estimates suggest the most heavily raided regions had been more developed, not less. In 2011, Nunn and Leonard Wantchekon linked ethnic-group export data to the 2005 Afrobarometer survey covering over 20,000 respondents across 16 African countries. Descendants of heavily raided ethnic groups reported significantly lower trust in relatives, neighbours, co-ethnics, and local councils. John Dalton and Tin Cheuk Leung (2014) later traced another lasting demographic imprint: because the transatlantic trade took predominantly men while the Indian Ocean trade took more women, prolonged sex-ratio imbalances help explain why polygyny remains far more common in western Africa than in eastern Africa today.",
+   "source": {
+    "title": "The Long-Term Effects of Africa's Slave Trades",
+    "author": "Nathan Nunn",
+    "year": 2008,
+    "url": "https://doi.org/10.1162/qjec.2008.123.1.139"
+   },
+   "paths": [
+    "divergence"
+   ],
+   "goDeeper": [
+    {
+     "id": "nunn-long-term-effects-africa-slave-trades-2008",
+     "title": "The Long-Term Effects of Africa's Slave Trades",
+     "authors": "Nathan Nunn",
+     "year": 2008,
+     "type": "paper",
+     "file": "summaries/nunn-long-term-effects-africa-slave-trades-2008.html",
+     "sourceUrl": "https://doi.org/10.1162/qjec.2008.123.1.139",
+     "tier": 1
+    },
+    {
+     "id": "nunn-wantchekon-slave-trade-mistrust-africa-2011",
+     "title": "The Slave Trade and the Origins of Mistrust in Africa",
+     "authors": "Nathan Nunn & Leonard Wantchekon",
+     "year": 2011,
+     "type": "paper",
+     "file": "summaries/nunn-wantchekon-slave-trade-mistrust-africa-2011.html",
+     "sourceUrl": "https://doi.org/10.1257/aer.101.7.3221",
+     "tier": 2
+    },
+    {
+     "id": "dalton-leung-polygyny-african-slave-trade-2014",
+     "title": "Why Is Polygyny More Prevalent in Western Africa? An African Slave Trade Perspective",
+     "authors": "John T. Dalton & Tin Cheuk Leung",
+     "year": 2014,
+     "type": "paper",
+     "file": "summaries/dalton-leung-polygyny-african-slave-trade-2014.html",
+     "sourceUrl": "https://doi.org/10.1086/676531",
+     "tier": 3
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "great-fear-1789",
+   "topic": "history",
+   "topics": [
+    "history"
+   ],
+   "title": "The Great Fear of 1789: how rural rumours raced across France and toppled feudalism",
+   "summary": "In the summer of 1789, days after the Bastille fell in Paris, a strange wave of panic swept the French countryside. Word spread from village to village that bands of armed brigands, hired by angry nobles, were marching to burn the wheat harvest and starve the peasants.\n\nNo brigands ever arrived. Yet between late July and early August, peasants grabbed pitchforks and muskets, formed local militias, and stormed nobles' châteaux — not usually to kill, but to find and burn the manor rolls that listed their feudal dues. Alarmed by the rural uprising, deputies in the National Assembly voted on the night of 4 August to abolish the feudal system.\n\nFor nearly a century, historians have studied Georges Lefebvre's 1932 classic on the Great Fear, debating whether it was blind mob hysteria or a rational response to hunger and political crisis. In 2025, a team of physicists and historians led by Stefano Zapperi digitized Lefebvre's archive and modelled the rumour like an epidemic.\n\nThe rumour behaved remarkably like a contagious disease, peaking at the end of July and travelling fastest along main roads through populous, literate, and wealthier towns — places with the most at stake in the coming revolution.",
+   "deepDive": "Georges Lefebvre's 1932 study, La Grande Peur de 1789 (translated into English in 1973), mapped the panic across rural France between 20 July and 6 August 1789, tracing six or seven distinct starting points where ordinary sightings — travellers, beggars, or dust clouds — were mistaken for armies of brigands. Lefebvre argued that the fear was not mere madness: a disastrous 1788 harvest, soaring bread prices, and noble resistance at Versailles had primed peasants to believe an aristocratic plot was underway. Timothy Tackett (2015) placed the Great Fear inside a wider psychology of conspiracy and suspicion that shaped revolutionary politics from 1789 through the Terror of 1793–94. In 2025, Stefano Zapperi, Constant Varlet-Bertrand, Cécile Bastidon, Caterina A. M. La Porta, and Antoine Parent published an epidemiological reconstruction in Nature using Lefebvre's dated town records and an 18th-century French road network. They estimated a basic reproduction number (R0) of 1.5, with a sharp peak on 30 July followed by rapid decay. Crucially, transmission was highest in more populous, literate, and wealthier areas with higher wheat prices and unequal land ownership, supporting the view that the Great Fear was politically grounded rather than an outburst of purely irrational rural panic.",
+   "source": {
+    "title": "Epidemiology models explain rumour spreading during France's Great Fear of 1789",
+    "author": "Stefano Zapperi, Constant Varlet-Bertrand, Cécile Bastidon, Caterina A. M. La Porta & Antoine Parent",
+    "year": 2025,
+    "url": "https://doi.org/10.1038/s41586-025-09392-2"
+   },
+   "paths": [
+    "revolutions"
+   ],
+   "goDeeper": [
+    {
+     "id": "lefebvre-great-fear-1789-1932",
+     "title": "The Great Fear of 1789: Rural Panic in Revolutionary France",
+     "authors": "Georges Lefebvre",
+     "year": 1932,
+     "type": "book",
+     "file": "summaries/lefebvre-great-fear-1789-1932.html",
+     "sourceUrl": "https://openlibrary.org/books/OL5415110M/The_great_fear_of_1789",
+     "tier": 1
+    },
+    {
+     "id": "tackett-coming-of-the-terror-2015",
+     "title": "The Coming of the Terror in the French Revolution",
+     "authors": "Timothy Tackett",
+     "year": 2015,
+     "type": "book",
+     "file": "summaries/tackett-coming-of-the-terror-2015.html",
+     "sourceUrl": "https://www.hup.harvard.edu/books/9780674979895",
+     "tier": 2
+    },
+    {
+     "id": "zapperi-epidemiology-great-fear-1789-2025",
+     "title": "Epidemiology models explain rumour spreading during France's Great Fear of 1789",
+     "authors": "Stefano Zapperi, Constant Varlet-Bertrand, Cécile Bastidon, Caterina A. M. La Porta & Antoine Parent",
+     "year": 2025,
+     "type": "paper",
+     "file": "summaries/zapperi-epidemiology-great-fear-1789-2025.html",
+     "sourceUrl": "https://doi.org/10.1038/s41586-025-09392-2",
+     "tier": 3
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "implementation-intentions",
+   "topic": "psychology",
+   "topics": [
+    "psychology"
+   ],
+   "title": "If-then plans: why deciding when and where beats willpower alone",
+   "summary": "Most of us know the gap between wanting to do something and actually doing it. You intend to exercise more, finish a report, or eat better — and then the day slips past without a single step taken.\n\nIn the 1990s, psychologist Peter Gollwitzer proposed a remarkably simple bridge across that gap: an 'implementation intention'. Instead of stopping at a goal ('I want to write my report'), you tie the action to a specific future cue in an if-then sentence: 'If it is 9 a.m. after breakfast on Tuesday, then I will sit at my desk and write for thirty minutes.'\n\nIn one classic experiment with Veronika Brandstätter, students were asked to write a short essay about their Christmas Eve within forty-eight hours of the holiday. Roughly three-quarters of those who wrote down an exact time and place finished on time, compared with about a third of those who only committed to the goal.\n\nBy deciding in advance, you hand control of starting over to the environment: when the cue arrives, the action triggers almost automatically, without another round of negotiation. Later field trials, however, show that if-then plans are not magic — when people do not truly care about the goal, or when plans are delivered as a hurried online form, the boost can shrink or vanish.",
+   "deepDive": "Peter Gollwitzer (1999) distinguished 'goal intentions' ('I intend to reach Z') from 'implementation intentions' ('If situation X arises, then I will perform response Y'). In Gollwitzer and Veronika Brandstätter's 1997 Christmas Eve study, students were asked to write a report on how they spent Christmas Eve and mail it within 48 hours; 71% of those who formed an implementation intention specifying when and where they would write sent the report on time, compared with 32% of control participants. In 2006, Gollwitzer and Paschal Sheeran published a landmark meta-analysis of 94 independent tests involving over 8,000 participants across health, academic, and interpersonal goals, finding a medium-to-large average effect of d = 0.65 for implementation intentions over goal intentions alone. Mechanism studies showed that specifying a cue makes people detect that cue faster and initiate the planned response more automatically, even under cognitive load. Yet real-world replications reveal clear boundaries. In a large double-blind randomised controlled trial of 1,273 university students, Silje Skår and colleagues (2011) tested brief online action plans and coping plans for increasing physical activity and found no statistically significant advantage over controls at follow-up, underscoring that light-touch online prompts work poorly when motivation is lukewarm or plans are vague.",
+   "source": {
+    "title": "Implementation intentions: Strong effects of simple plans",
+    "author": "Peter M. Gollwitzer",
+    "year": 1999,
+    "url": "https://doi.org/10.1037/0003-066X.54.7.493"
+   },
+   "paths": [
+    "habits"
+   ],
+   "goDeeper": [
+    {
+     "id": "gollwitzer-implementation-intentions-1999",
+     "title": "Implementation intentions: Strong effects of simple plans",
+     "authors": "Peter M. Gollwitzer",
+     "year": 1999,
+     "type": "paper",
+     "file": "summaries/gollwitzer-implementation-intentions-1999.html",
+     "sourceUrl": "https://doi.org/10.1037/0003-066X.54.7.493",
+     "tier": 1
+    },
+    {
+     "id": "gollwitzer-sheeran-meta-analysis-2006",
+     "title": "Implementation Intentions and Goal Achievement: A Meta-analysis of Effects and Processes",
+     "authors": "Peter M. Gollwitzer & Paschal Sheeran",
+     "year": 2006,
+     "type": "paper",
+     "file": "summaries/gollwitzer-sheeran-meta-analysis-2006.html",
+     "sourceUrl": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+     "tier": 2
+    },
+    {
+     "id": "skaar-online-planning-physical-activity-2011",
+     "title": "Do brief online planning interventions increase physical activity amongst university students? A randomised controlled trial",
+     "authors": "Silje Skår, Falko F. Sniehotta, Gerard J. Molloy, Andrew Prestwich & Vera Araújo-Soares",
+     "year": 2011,
+     "type": "paper",
+     "file": "summaries/skaar-online-planning-physical-activity-2011.html",
+     "sourceUrl": "https://doi.org/10.1080/08870440903456877",
+     "tier": 3
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "hot-hand-reversal",
+   "topic": "psychology",
+   "topics": [
+    "psychology"
+   ],
+   "title": "The hot hand: how a famous myth turned out to have a real streak hiding inside it",
+   "summary": "Every basketball fan has seen a player sink three shots in a row and suddenly seem unstoppable. In 1985, psychologists Thomas Gilovich, Robert Vallone, and Amos Tversky tested whether that 'hot hand' was real. They analysed Philadelphia 76ers game records and ran a controlled shooting experiment with Cornell varsity players.\n\nTheir verdict stunned sports fans: players were no more likely to make a shot after a streak of hits than after a streak of misses. For thirty years, the 'hot hand fallacy' stood as a textbook proof that human brains invent streaks inside pure chance.\n\nThen, in 2018, economists Joshua Miller and Adam Sanjurjo uncovered a subtle mathematical trap in the original test. Imagine flipping a fair coin four times and recording only the flips that come right after a heads. You would expect half of them to be heads — yet mathematically, the average is noticeably below half, because selecting streaks inside a short sequence creates a downward selection bias.\n\nWhen Miller and Sanjurjo corrected for that hidden bias in the 1985 Cornell shooting data, the classic conclusion flipped: players really did shoot better on a streak. In real games, the effect can still be small because defenders crowd a hot shooter — but the thirty-year textbook myth turned out to contain a real statistical illusion of its own.",
+   "deepDive": "Thomas Gilovich, Robert Vallone, and Amos Tversky (1985) surveyed 100 basketball fans and found that 91% believed a player has a better chance of making a shot after hitting the last two or three. Yet in 48 home games of the 1980–81 Philadelphia 76ers, in Boston Celtics free-throw records, and in a controlled experiment where 26 Cornell varsity players each took 100 shots from a fixed distance, conditional hit rates after streaks of makes were not significantly higher than after misses — leading them to call the hot hand 'a powerful and widely shared cognitive illusion'. Three decades later, Joshua Miller and Adam Sanjurjo (2018, Econometrica) proved that in any finite sequence of independent coin flips, measuring the empirical proportion of heads immediately following a streak of k heads is strictly biased downward below 0.5. The bias shrinks as sequence length grows, but for k = 3 in a 100-shot sequence it is substantial. Re-analysing GVT's original Cornell data with an unbiased estimator reversed the finding, revealing statistically significant streak shooting with large effect sizes; similar bias corrections also reversed replications such as Avugos et al. (2013) and Koehler and Conley (2003). Complementing this, Brett Green and Jeffrey Zwiebel (2018, Management Science) analysed Major League Baseball panel data — where defenders cannot double-team a hot hitter the way basketball defenders can — and found strong hot-hand evidence across all 10 statistical categories they examined, equivalent to roughly half to one standard deviation of player ability.",
+   "source": {
+    "title": "Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers",
+    "author": "Joshua B. Miller & Adam Sanjurjo",
+    "year": 2018,
+    "url": "https://doi.org/10.3982/ECTA14943"
+   },
+   "paths": [
+    "probability"
+   ],
+   "goDeeper": [
+    {
+     "id": "gilovich-vallone-tversky-hot-hand-1985",
+     "title": "The hot hand in basketball: On the misperception of random sequences",
+     "authors": "Thomas Gilovich, Robert Vallone & Amos Tversky",
+     "year": 1985,
+     "type": "paper",
+     "file": "summaries/gilovich-vallone-tversky-hot-hand-1985.html",
+     "sourceUrl": "https://doi.org/10.1016/0010-0285(85)90010-6",
+     "tier": 1
+    },
+    {
+     "id": "miller-sanjurjo-surprised-hot-hand-2018",
+     "title": "Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers",
+     "authors": "Joshua B. Miller & Adam Sanjurjo",
+     "year": 2018,
+     "type": "paper",
+     "file": "summaries/miller-sanjurjo-surprised-hot-hand-2018.html",
+     "sourceUrl": "https://doi.org/10.3982/ECTA14943",
+     "tier": 2
+    },
+    {
+     "id": "green-zwiebel-hot-hand-baseball-2018",
+     "title": "The Hot-Hand Fallacy: Cognitive Mistakes or Equilibrium Adjustments? Evidence from Major League Baseball",
+     "authors": "Brett Green & Jeffrey Zwiebel",
+     "year": 2018,
+     "type": "paper",
+     "file": "summaries/green-zwiebel-hot-hand-baseball-2018.html",
+     "sourceUrl": "https://doi.org/10.1287/mnsc.2017.2804",
+     "tier": 3
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "distant-reading",
+   "topic": "literature",
+   "topics": [
+    "literature"
+   ],
+   "title": "Distant reading: what happens when you count thousands of novels instead of reading twenty",
+   "summary": "If you ask a literary scholar about the nineteenth-century British novel, they will probably talk about Jane Austen, Charles Dickens, or George Eliot. Yet tens of thousands of novels were published in Britain during that century. Almost all of them belong to what scholar Margaret Cohen called 'the great unread'.\n\nIn 2000, literary historian Franco Moretti proposed a provocative response: 'distant reading'. Instead of closely analysing a handful of canonical masterpieces line by line, scholars could step back and treat huge archives of forgotten books as data — tracking titles, genres, sentence patterns, and publication waves across decades using graphs, maps, and computational tools.\n\nWhen Moretti charted British novel genres from 1740 to 1900, he found that whole genres — Gothic novels, silver-fork romances, industrial novels — rose and faded in regular generational waves of roughly twenty-five to thirty years. Looking at thousands of forgotten books changed the picture of literary history.\n\nThe approach sparked fierce pushback. In 2019, critic Nan Z. Da audited computational literary studies and argued that many statistical claims were either trivial, methodologically flawed, or over-hyped. Distant reading did not replace close reading, but the clash sharpened what counting can — and cannot — tell us about books.",
+   "deepDive": "Franco Moretti introduced the term 'distant reading' in his 2000 New Left Review essay 'Conjectures on World Literature' (pp. 54–68), arguing that close reading of a tiny canon cannot capture world literature when 99% of published novels go unread. In his three-part New Left Review series 'Graphs, Maps, Trees' (2003–2004, published as a book in 2005), Moretti plotted British novel publication surges across the 18th and 19th centuries and mapped 44 distinct British novel genres between 1740 and 1900, observing that genres tended to last around 25–30 years — roughly one human generation — before giving way to new forms. Later computational literary studies expanded this programme with topic modelling, stylometry, and machine learning across tens of thousands of digitised texts. In 2019, Nan Z. Da published a high-profile critique in Critical Inquiry ('The Computational Case against Computational Literary Studies', vol. 45, no. 3, pp. 601–639), reproducing and scrutinising prominent computational literary papers. Da argued that statistical tools frequently mistook noisy metadata or obvious surface features for literary insight, and that what was genuinely true in computational findings was often already obvious to close readers, while what was novel was often statistically unsupported. Defenders countered that quantitative methods can still uncover macro-scale historical shifts — such as long-term changes in diction, gender representation, and genre boundaries — when used with statistical care.",
+   "source": {
+    "title": "Conjectures on World Literature",
+    "author": "Franco Moretti",
+    "year": 2000,
+    "url": "https://newleftreview.org/issues/ii1/articles/franco-moretti-conjectures-on-world-literature"
+   },
+   "paths": [
+    "theory"
+   ],
+   "goDeeper": [
+    {
+     "id": "moretti-conjectures-world-literature-2000",
+     "title": "Conjectures on World Literature",
+     "authors": "Franco Moretti",
+     "year": 2000,
+     "type": "paper",
+     "file": "summaries/moretti-conjectures-world-literature-2000.html",
+     "sourceUrl": "https://newleftreview.org/issues/ii1/articles/franco-moretti-conjectures-on-world-literature",
+     "tier": 1
+    },
+    {
+     "id": "moretti-graphs-maps-trees-2003",
+     "title": "Graphs, Maps, Trees: Abstract Models for Literary History — 1",
+     "authors": "Franco Moretti",
+     "year": 2003,
+     "type": "paper",
+     "file": "summaries/moretti-graphs-maps-trees-2003.html",
+     "sourceUrl": "https://newleftreview.org/issues/ii24/articles/franco-moretti-graphs-maps-trees-1",
+     "tier": 2
+    },
+    {
+     "id": "da-computational-literary-studies-2019",
+     "title": "The Computational Case against Computational Literary Studies",
+     "authors": "Nan Z. Da",
+     "year": 2019,
+     "type": "paper",
+     "file": "summaries/da-computational-literary-studies-2019.html",
+     "sourceUrl": "https://doi.org/10.1086/702594",
+     "tier": 3
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "stories-vs-expository-memory",
+   "topic": "literature",
+   "topics": [
+    "literature",
+    "psychology"
+   ],
+   "title": "Why stories stick: how narrative structure helps memory and comprehension",
+   "summary": "If someone hands you a dry essay explaining a concept and a short story covering similar ground, which one will you understand faster and remember longer? Writers and teachers have claimed for centuries that stories stick better in the mind than essays — and decades of psychology experiments have put that intuition to the test.\n\nIn a classic 1969 memory experiment, Gordon Bower and Michal Clark asked students to memorise twelve lists of ten unrelated nouns. Half studied the lists normally; the other half wove each list into a quick mini-story. On an immediate test both groups scored perfectly, but after all twelve lists had been learned, the storytellers remembered roughly seven times as many words as the control group.\n\nFor years, though, studies comparing full narrative passages against expository essays gave mixed results. In 2021, Raymond Mar and colleagues pooled the evidence in a large meta-analysis covering over 33,000 participants across 78 samples. Overall, people understood and remembered stories substantially better than expository texts — an advantage of more than half a standard deviation.\n\nStories mirror how everyday human experience unfolds: characters pursue goals, hit obstacles, and trigger cause-and-effect chains. That familiar structure acts like mental scaffolding — though it is not a universal shortcut, since readers can also lose sight of technical details if a story distracts from the point.",
+   "deepDive": "In 1969, Gordon H. Bower and Michal C. Clark tested narrative chaining in Psychonomic Science: participants studied 12 serial lists of 10 nouns each, with Narrative participants given 1–2 minutes to weave each list into a meaningful story and yoked Control participants given identical study time for normal rehearsal. Immediate recall was perfect for both groups, but on a delayed probe test across all 12 lists, average median recall was 93% for Narrative participants versus 13% for Controls — six to seven times higher. Moving from word lists to full texts, Virginia Clinton and colleagues (2020, Reading and Writing) meta-analysed 19 independent studies (1,714 participants) on inferential comprehension — connecting ideas across a text — and found a clear narrative advantage over expository text (Hedges' g = 0.36). In 2021, Raymond A. Mar, Jingyuan Li, Anh T. P. Nguyen, and Cindy P. Ta published a broader three-level random-effects meta-analysis in Psychonomic Bulletin & Review covering 150 effect sizes from 78 unique samples and 33,078 participants. Across both memory and comprehension, narratives outperformed expository texts with a mean Hedges' g = 0.55 (95% CI: 0.31 to 0.79, p < .001). Heterogeneity across studies was very high (I² = 98%), showing that the size of the narrative advantage varies widely with text difficulty, topic familiarity, and what readers are tested on, even though the overall direction remained robust in leave-one-out sensitivity checks.",
+   "source": {
+    "title": "Memory and comprehension of narrative versus expository texts: A meta-analysis",
+    "author": "Raymond A. Mar, Jingyuan Li, Anh T. P. Nguyen & Cindy P. Ta",
+    "year": 2021,
+    "url": "https://doi.org/10.3758/s13423-020-01853-1"
+   },
+   "paths": [
+    "mind"
+   ],
+   "goDeeper": [
+    {
+     "id": "bower-clark-narrative-stories-serial-learning-1969",
+     "title": "Narrative stories as mediators for serial learning",
+     "authors": "Gordon H. Bower & Michal C. Clark",
+     "year": 1969,
+     "type": "paper",
+     "file": "summaries/bower-clark-narrative-stories-serial-learning-1969.html",
+     "sourceUrl": "https://link.springer.com/article/10.3758/BF03332778",
+     "tier": 1
+    },
+    {
+     "id": "mar-li-nguyen-ta-narrative-expository-meta-2021",
+     "title": "Memory and comprehension of narrative versus expository texts: A meta-analysis",
+     "authors": "Raymond A. Mar, Jingyuan Li, Anh T. P. Nguyen & Cindy P. Ta",
+     "year": 2021,
+     "type": "paper",
+     "file": "summaries/mar-li-nguyen-ta-narrative-expository-meta-2021.html",
+     "sourceUrl": "https://doi.org/10.3758/s13423-020-01853-1",
+     "tier": 2
+    },
+    {
+     "id": "clinton-inferential-comprehension-narrative-expository-2020",
+     "title": "Inferential comprehension differences between narrative and expository texts: a systematic review and meta-analysis",
+     "authors": "Virginia Clinton, Terrill Taylor, Surjya Bajpayee, Mark L. Davison, Sarah E. Carlson & Ben Seipel",
+     "year": 2020,
+     "type": "paper",
+     "file": "summaries/clinton-inferential-comprehension-narrative-expository-2020.html",
+     "sourceUrl": "https://link.springer.com/article/10.1007/s11145-020-10044-2",
+     "tier": 3
+    }
+   ],
+   "tier": 2
+  },
+  {
+   "id": "bumblebee-cultural-traditions",
+   "topic": "biology",
+   "topics": [
+    "biology"
+   ],
+   "title": "Bumblebee traditions: how tiny-brained insects pass on tricks they cannot invent alone",
+   "summary": "Culture — skills learned from others and passed down across a group — was long assumed to belong mainly to big-brained animals like humans, apes, whales, and birds. Insects, with brains smaller than a sesame seed, were supposed to run almost entirely on instinct.\n\nOver the past decade, Lars Chittka's laboratory at Queen Mary University of London upended that picture using buff-tailed bumblebees. First, Sylvain Alem and colleagues trained individual bees to pull a string to drag an artificial flower out from under a transparent lid. Naive bees rarely figured it out alone, yet once a colony watched a single trained demonstrator, the string-pulling habit spread across most foragers.\n\nNext, Alice Bridges and colleagues built a puzzle box that could be opened either by pushing a red tab clockwise or a blue tab counter-clockwise. Colonies seeded with a 'red' demonstrator overwhelmingly stuck to the red technique, while 'blue' colonies stuck to blue — creating arbitrary local traditions.\n\nIn 2024, Bridges and colleagues raised the bar with a two-step puzzle box requiring an unrewarded first move before the second move unlocked sugar water. Three control colonies failed to crack it even after weeks of trying. Yet a third of naive bees who watched a trained demonstrator mastered the two-step sequence — challenging the claim that socially learning behaviours beyond individual invention is uniquely human.",
+   "deepDive": "In 2016, Sylvain Alem, Clint J. Perry, Lars Chittka, and colleagues (PLOS Biology) trained 23 of 40 bumblebees (Bombus terrestris) stepwise to pull a string to retrieve a sugar-loaded blue disc from beneath a Plexiglas table. Spontaneous innovation was extraordinarily rare: across 291 naive individuals tested once and 110 tested twice, no further innovators emerged, and in control colonies given 5 days of foraging, zero bees learned. Yet 60% of naive observers (15 of 25) pulled the string on their very first trial after watching a trained demonstrator, and in open diffusion colonies the skill spread to most foragers even after the original demonstrator was removed. In 2023, Alice D. Bridges and colleagues (PLOS Biology) introduced a two-option rotating puzzle box (red tab clockwise vs blue tab counter-clockwise). In colonies seeded with a demonstrator, a mean of 98.6% of all box openings used the demonstrated variant (and at least 96.8% even in the weakest colony), maintaining distinct group traditions even when the other option was discovered. Finally, in Nature (2024), Bridges, Amanda Royka, Lars Chittka, and colleagues tested a two-step puzzle box where the first step gave no reward. Across three control colonies exposed for 12 to 24 days (36 to 72 hours of closed boxes), not a single bee solved it alone. When paired with a trained demonstrator, 5 of 15 naive observers (33%) passed the unrewarded two-step learning test (3 on the first try, 2 on the third). Critics and the authors alike note that bee colonies last only a single season in temperate climates, so wild bumblebees do not accumulate multi-generational traditions the way humans do — even though their tiny brains already possess a key cognitive building block.",
+   "source": {
+    "title": "Bumblebees socially learn behaviour too complex to innovate alone",
+    "author": "Alice D. Bridges, Amanda Royka, Tara Wilson, Charlotte Lockwood, Jasmin Richter, Mikko Juusola & Lars Chittka",
+    "year": 2024,
+    "url": "https://doi.org/10.1038/s41586-024-07126-4"
+   },
+   "paths": [
+    "animal-culture"
+   ],
+   "goDeeper": [
+    {
+     "id": "alem-chittka-bumblebee-string-pulling-2016",
+     "title": "Associative Mechanisms Allow for Social Learning and Cultural Transmission of String Pulling in an Insect",
+     "authors": "Sylvain Alem, Clint J. Perry, Xingfu Zhu, Olli J. Loukola, Thomas Ingraham, Eirik Søvik & Lars Chittka",
+     "year": 2016,
+     "type": "paper",
+     "file": "summaries/alem-chittka-bumblebee-string-pulling-2016.html",
+     "sourceUrl": "https://doi.org/10.1371/journal.pbio.1002564",
+     "tier": 1
+    },
+    {
+     "id": "bridges-chittka-bumblebee-puzzle-box-2023",
+     "title": "Bumblebees acquire alternative puzzle-box solutions via social learning",
+     "authors": "Alice D. Bridges, HaDi MaBouDi, Olga Procenko, Charlotte Lockwood, Yaseen Mohammed, Amelia Kowalewska, José Eric Romero González, Joseph L. Woodgate & Lars Chittka",
+     "year": 2023,
+     "type": "paper",
+     "file": "summaries/bridges-chittka-bumblebee-puzzle-box-2023.html",
+     "sourceUrl": "https://doi.org/10.1371/journal.pbio.3002019",
+     "tier": 2
+    },
+    {
+     "id": "bridges-chittka-bumblebee-two-step-culture-2024",
+     "title": "Bumblebees socially learn behaviour too complex to innovate alone",
+     "authors": "Alice D. Bridges, Amanda Royka, Tara Wilson, Charlotte Lockwood, Jasmin Richter, Mikko Juusola & Lars Chittka",
+     "year": 2024,
+     "type": "paper",
+     "file": "summaries/bridges-chittka-bumblebee-two-step-culture-2024.html",
+     "sourceUrl": "https://doi.org/10.1038/s41586-024-07126-4",
+     "tier": 3
+    }
+   ],
+   "tier": 3
+  },
+  {
+   "id": "thermus-aquaticus-pcr",
+   "topic": "biology",
+   "topics": [
+    "biology"
+   ],
+   "title": "Boiling-water bacteria: how a Yellowstone field trip unlocked modern DNA copying",
+   "summary": "In the late 1960s, microbiologist Thomas Brock went to Yellowstone National Park to investigate a simple curiosity: could anything really live in scalding hot springs? Conventional biology held that complex life broke down well below boiling point. Yet Brock and his undergraduate student Hudson Freeze isolated a yellow-pigmented bacterium thriving at over 70 degrees Celsius, naming it Thermus aquaticus.\n\nFor nearly twenty years, the microbe sat quietly in a public culture collection — an intriguing curiosity with no obvious commercial use. In 1976, Alice Chien, David Edgar, and John Trela purified its DNA-copying enzyme and noted that it worked best at an astonishing 80 degrees Celsius.\n\nMeanwhile, in the mid-1980s, scientists at Cetus Corporation were trying to make Kary Mullis's new polymerase chain reaction (PCR) practical. Copying DNA required heating the tube near boiling on every cycle to unzip the strands — which destroyed the ordinary E. coli enzyme each time, forcing technicians to add fresh enzyme by hand cycle after cycle.\n\nThen Randall Saiki, David Gelfand, Mullis, and colleagues pulled Thermus aquaticus's heat-proof enzyme off the shelf. In 1988 they showed it survived the heat and multiplied a single DNA sequence more than ten million times in one automated run — turning an obscure Yellowstone microbe into the engine of modern genetics, forensics, and diagnostic testing.",
+   "deepDive": "Thomas D. Brock and Hudson Freeze (1969, Journal of Bacteriology) isolated Thermus aquaticus gen. n. and sp. n. from thermal springs in Yellowstone National Park (as well as a California hot spring and hot tap water), reporting that enrichment required incubation at 70 to 75 °C in dilute organic media. The bacteria were gram-negative, nonsporulating, nonmotile rods with yellow carotenoid pigment. Seven years later, Alice Chien, David B. Edgar, and John M. Trela (1976, Journal of Bacteriology) purified a stable DNA polymerase from T. aquaticus with a temperature optimum of 80 °C, pH optimum of 8.0, and an estimated molecular weight of roughly 63,000 to 68,000, lacking the exonuclease activities found in E. coli polymerase. Twelve years after that, Randall K. Saiki, David H. Gelfand, Susanne Stoffel, Stephen J. Scharf, Russell Higuchi, Glenn T. Horn, Kary B. Mullis, and Henry A. Erlich (1988, Science) replaced E. coli Klenow fragment with Taq polymerase in PCR. Because Taq survived repeated denaturation heating, PCR could be automated in a thermal cycler and run at higher annealing temperatures: the authors amplified single-copy human genomic sequences by a factor of more than 10 million, copied segments up to 2,000 base pairs, and detected a single target DNA molecule present in 100,000 cells. Taq polymerase still has a well-known limitation — it lacks 3'→5' proofreading exonuclease activity, making it more error-prone than later high-fidelity thermostable polymerases such as Pfu.",
+   "source": {
+    "title": "Thermus aquaticus gen. n. and sp. n., a Nonsporulating Extreme Thermophile",
+    "author": "Thomas D. Brock & Hudson Freeze",
+    "year": 1969,
+    "url": "https://doi.org/10.1128/jb.98.1.289-297.1969"
+   },
+   "paths": [
+    "lab-surprises"
+   ],
+   "goDeeper": [
+    {
+     "id": "brock-freeze-thermus-aquaticus-1969",
+     "title": "Thermus aquaticus gen. n. and sp. n., a Nonsporulating Extreme Thermophile",
+     "authors": "Thomas D. Brock & Hudson Freeze",
+     "year": 1969,
+     "type": "paper",
+     "file": "summaries/brock-freeze-thermus-aquaticus-1969.html",
+     "sourceUrl": "https://doi.org/10.1128/jb.98.1.289-297.1969",
+     "tier": 1
+    },
+    {
+     "id": "chien-edgar-trela-taq-polymerase-1976",
+     "title": "Deoxyribonucleic acid polymerase from the extreme thermophile Thermus aquaticus",
+     "authors": "Alice Chien, David B. Edgar & John M. Trela",
+     "year": 1976,
+     "type": "paper",
+     "file": "summaries/chien-edgar-trela-taq-polymerase-1976.html",
+     "sourceUrl": "https://doi.org/10.1128/jb.127.3.1550-1557.1976",
+     "tier": 2
+    },
+    {
+     "id": "saiki-mullis-erlich-taq-pcr-1988",
+     "title": "Primer-Directed Enzymatic Amplification of DNA with a Thermostable DNA Polymerase",
+     "authors": "Randall K. Saiki, David H. Gelfand, Susanne Stoffel, Stephen J. Scharf, Russell Higuchi, Glenn T. Horn, Kary B. Mullis & Henry A. Erlich",
+     "year": 1988,
+     "type": "paper",
+     "file": "summaries/saiki-mullis-erlich-taq-pcr-1988.html",
+     "sourceUrl": "https://doi.org/10.1126/science.2448875",
+     "tier": 3
+    }
+   ],
+   "tier": 2
   }
  ]
 }
